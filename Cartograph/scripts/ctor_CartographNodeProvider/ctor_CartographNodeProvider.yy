@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ctor_CartographNodeProvider",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ctor_CartographNodeProvider",
+  "parent":{
+    "name":"Cartograph",
+    "path":"folders/_Packages/Alphish/Cartograph.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
