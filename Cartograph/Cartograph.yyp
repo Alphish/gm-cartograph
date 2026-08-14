@@ -25,13 +25,13 @@
   },
   "name":"Cartograph",
   "resources":[
-    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"ctrl_Cartograph","path":"objects/ctrl_Cartograph/ctrl_Cartograph.yy",},},
     {"id":{"name":"ctrl_DemoGraph","path":"objects/ctrl_DemoGraph/ctrl_DemoGraph.yy",},},
     {"id":{"name":"obj_CartographLink","path":"objects/obj_CartographLink/obj_CartographLink.yy",},},
     {"id":{"name":"obj_CartographNode","path":"objects/obj_CartographNode/obj_CartographNode.yy",},},
     {"id":{"name":"obj_DemoLink","path":"objects/obj_DemoLink/obj_DemoLink.yy",},},
     {"id":{"name":"obj_DemoNode","path":"objects/obj_DemoNode/obj_DemoNode.yy",},},
+    {"id":{"name":"rm_Demo","path":"rooms/rm_Demo/rm_Demo.yy",},},
     {"id":{"name":"ctor_Cartograph","path":"scripts/ctor_Cartograph/ctor_Cartograph.yy",},},
     {"id":{"name":"ctor_CartographLink","path":"scripts/ctor_CartographLink/ctor_CartographLink.yy",},},
     {"id":{"name":"ctor_CartographLinkProvider","path":"scripts/ctor_CartographLinkProvider/ctor_CartographLinkProvider.yy",},},
@@ -43,7 +43,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"rm_Demo","path":"rooms/rm_Demo/rm_Demo.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
