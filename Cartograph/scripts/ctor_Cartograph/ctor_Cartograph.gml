@@ -1,0 +1,3 @@
+function Cartograph() constructor {
+    nodes = [];
+}
